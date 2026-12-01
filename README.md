@@ -37,11 +37,11 @@ You can access and test the live running deployment of ASI OTT through any of th
    *Custom production domain with global CDN acceleration and direct cloud delivery.*
 
 2. **Secondary Mirror (Vercel Serverless Edge):**  
-   👉 [**https://asi-ott.vercel.app**](https://asi-ott.vercel.app/)  
+   👉 [**https://asi-ott.vercel.app**](https://asiott.vercel.app/)  
    *Serverless edge deployment powered by Vercel for fast global asset delivery.*
 
 3. **Alternative Mirror (Render Web Service):**  
-   👉 [**https://asi-ott-7c3v.onrender.com**](https://asi-ott-7c3v.onrender.com/)  
+   👉 [**https://asi-ott-7c3v.onrender.com**](https://asiott.onrender.com/)  
    *Persistent backend container on Render with automated scraping memory caching.*
 
 > **Note on Service Availability:**  
